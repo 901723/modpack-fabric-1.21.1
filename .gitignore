@@ -1,0 +1,23 @@
+﻿# Minecraft
+world/
+world_nether/
+world_the_end/
+
+# Logs
+logs/
+*.log
+
+# Server
+eula.txt
+server.properties
+
+# Java
+*.class
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
